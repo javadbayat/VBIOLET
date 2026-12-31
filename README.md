@@ -16,6 +16,9 @@ Then the `VBIOLET.htc` library must be imported into the `Office` namespace by a
 <?import namespace="Office" implementation="VBIOLET.htc" ?>
 ```
 
+> [!NOTE]
+> To use the VBIOLET library in your HTA, you must NOT have enabled HTML5 support in your HTA by using `<meta http-equiv="x-ua-compatible" content="ie=9">`. Otherwise, VBIOLET won't work in your application.
+
 ## Basic Usage
 Then, within your `<head>` element, you can use the `<Office:VisualBasic>` element which represents "a Visual Basic module". You can enclose your desired Visual Basic code within this element. The given Visual Basic code must define one or more functions/subs; the ones that are marked `Public` can later be called from the scripts of the HTA. For example:
 
